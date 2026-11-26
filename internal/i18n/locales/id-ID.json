@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Kembali"
+  },
+  "blockPage": {
+    "title": "Permintaan diblokir",
+    "heading": "Diblokir oleh Zen",
+    "rule": "Aturan:",
+    "filterList": "Daftar filter:",
+    "allow": "Izinkan"
+  },
+  "errorPage": {
+    "technicalDetails": "Detail teknis",
+    "retry": "Coba lagi",
+    "timeout": {
+      "title": "Situs ini terlalu lama merespons",
+      "message": "Server tidak merespons tepat waktu. Server mungkin kelebihan beban, atau ada masalah dengan koneksi Anda."
+    },
+    "notFound": {
+      "title": "Server tidak ditemukan",
+      "message": "Zen tidak dapat menemukan server di alamat ini. Periksa alamat untuk kesalahan ketik, atau coba lagi sebentar lagi."
+    },
+    "refused": {
+      "title": "Koneksi ditolak",
+      "message": "Server menolak koneksi. Situs mungkin sedang mati, atau mungkin tidak menerima koneksi pada port ini."
+    },
+    "reset": {
+      "title": "Koneksi diatur ulang",
+      "message": "Koneksi ke server terputus. Biasanya ini bersifat sementara."
+    },
+    "tls": {
+      "title": "Koneksi aman gagal",
+      "message": "Zen tidak dapat membuat koneksi aman ke situs ini. Mencoba lagi mungkin akan menyambung ulang tanpa penyaringan Zen untuk situs ini."
+    },
+    "unreachable": {
+      "title": "Situs ini tidak dapat dijangkau",
+      "message": "Zen tidak dapat menjangkau server. Periksa koneksi Anda, atau coba lagi sebentar lagi."
+    },
+    "internal": {
+      "title": "Terjadi kesalahan",
+      "message": "Zen mengalami kesalahan internal saat memproses halaman ini. Mencoba lagi mungkin membantu."
+    }
+  }
+}

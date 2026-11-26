@@ -19,7 +19,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/irbis-sh/zen-desktop/internal/networkrules"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/networkrules"
 )
 
 func BenchmarkModifyReq(b *testing.B) {

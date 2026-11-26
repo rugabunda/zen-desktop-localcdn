@@ -9,7 +9,7 @@ import (
 	"testing"
 
 	"github.com/andybalholm/brotli"
-	"github.com/irbis-sh/zen-desktop/internal/httprewrite"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/httprewrite"
 )
 
 // The tests in this file check the lists of idle decoders, which are package-level state, so they don't

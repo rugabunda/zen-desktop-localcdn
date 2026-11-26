@@ -2,7 +2,7 @@
 
 <p>
   <picture>
-    <img src="https://github.com/irbis-sh/zen-desktop/blob/master/assets/appicon.png?raw=true" alt="Zen's Blue Shield Logo" width="150" />
+    <img src="https://github.com/rugabunda/zen-desktop-localcdn/blob/master/assets/appicon.png?raw=true" alt="Zen's Blue Shield Logo" width="150" />
   </picture>
 </p>
 
@@ -27,14 +27,69 @@ Edward Snowden, Permanent Record
 
 Zen is an open-source system-wide ad-blocker and privacy guard for Windows, macOS, and Linux. It works by setting up a proxy that intercepts HTTP requests from all applications, and blocks those serving ads, tracking scripts that monitor your behavior, malware, and other unwanted content. By operating at the system level, Zen can protect against threats that browser extensions cannot, such as trackers embedded in desktop applications and operating system components. Zen comes with many pre-installed filters, but also allows you to easily add hosts files and EasyList-style filters, enabling you to tailor your protection to your specific needs.
 
+> [!NOTE]
+> **This is a fork.** The active development branch is
+> [`feature/LocalCDN`](https://github.com/rugabunda/zen-desktop-localcdn/tree/feature/LocalCDN),
+> which adds a **Local Resource Interception & Injection Engine** — Zen serves
+> bundled copies of popular CDN libraries (jQuery, Bootstrap, React, Vue, and
+> more) directly from your device instead of fetching them from remote CDNs.
+> Architecture details live in
+> [`docs/internal/local-resource-engine.md`](docs/internal/local-resource-engine.md).
+> A clean, upstream-ready version of the feature (without the fork's module
+> rename) is on
+> [`pr/LocalCDN`](https://github.com/rugabunda/zen-desktop-localcdn/tree/pr/LocalCDN).
+>
+> **Fork users: disable self-updates** so upstream releases can't overwrite
+> this build — set `"updatePolicy": "disabled"` in `config.json` (located under
+> `%LOCALAPPDATA%\Zen\Config\` on Windows). Fresh installs from this fork
+> default to `disabled`.
+>
+> ## Screenshots
+
+<table>
+  <thead>
+    <tr>
+        <th>Request history</th>
+        <th>CDN Settings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Request history shows all requests blocked (red) or injected (green) by Zen. Each request can be inspected to see which filter and rule blocked it.
+      </td>
+      <td>
+        This branch of Zen comes with local CDN injection along wtih pre-installed frameworks. You can also add your own by providing a local copy.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0b65125e-831b-4881-9fc1-181f4f70cc42">
+          <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/0b65125e-831b-4881-9fc1-181f4f70cc42">
+          <img src="https://github.com/user-attachments/assets/0b65125e-831b-4881-9fc1-181f4f70cc42">
+        </picture>
+      </td>
+      <td align="center" valign="top">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9485a194-de2e-4225-bf34-e655cfb51520">
+          <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/9485a194-de2e-4225-bf34-e655cfb51520">
+          <img src="https://github.com/user-attachments/assets/9485a194-de2e-4225-bf34-e655cfb51520">
+        </picture>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 ## Downloads
 
 During the first run, Zen will prompt you to install a root certificate. This is required for Zen to be able to intercept and modify HTTPS requests. This certificate is generated locally and never leaves your device. For details on how this works and the steps we take to secure it, see our [security architecture](https://docs.irbis.sh/docs/zen/explanation/security-architecture/).
 
 ### Windows
 
-- x64: [💾 Installer](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen-amd64-installer.exe) | [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_windows_amd64.zip)
-- ARM64: [💾 Installer](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen-arm64-installer.exe) | [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_windows_arm64.zip)
+- x64: [💾 Installer](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen-amd64-installer.exe) | [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_windows_amd64.zip)
+- ARM64: [💾 Installer](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen-arm64-installer.exe) | [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_windows_arm64.zip)
 
 Unsure which version to download? Click on 'Start' and type 'View processor info'. The 'System type' field under 'Device specifications' will tell you which one you need.
 
@@ -48,8 +103,8 @@ winget install ZenPrivacy.ZenDesktop
 
 ### macOS
 
-- x64 (Intel): [💾 Installer](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen-amd64.dmg) | [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_darwin_amd64.tar.gz)
-- ARM64 (Apple Silicon): [💾 Installer](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen-arm64.dmg) | [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_darwin_arm64.tar.gz)
+- x64 (Intel): [💾 Installer](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen-amd64.dmg) | [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_darwin_amd64.tar.gz)
+- ARM64 (Apple Silicon): [💾 Installer](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen-arm64.dmg) | [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_darwin_arm64.tar.gz)
 
 Unsure which version to download? Learn at [Apple's website](https://support.apple.com/en-us/HT211814).
 
@@ -79,8 +134,8 @@ Other installation methods:
 
 - AUR: [👾 zen-adblocker-bin](https://aur.archlinux.org/packages/zen-adblocker-bin)
 - Nix: [❄️ Installation guide](https://docs.irbis.sh/docs/zen/how-to/install-nix/)
-- x64: [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_linux_amd64.tar.gz)
-- ARM64: [📦 Portable](https://github.com/irbis-sh/zen-desktop/releases/latest/download/Zen_linux_arm64.tar.gz)
+- x64: [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_linux_amd64.tar.gz)
+- ARM64: [📦 Portable](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest/download/Zen_linux_arm64.tar.gz)
 
 On Linux, automatic proxy configuration is currently only supported on GNOME- and KDE-based desktop environments.
 
@@ -123,7 +178,7 @@ On Linux, automatic proxy configuration is currently only supported on GNOME- an
 
 ## Development
 
-Follow the [getting started guide](docs/index.md#getting-started) to begin working on Zen development. If you have any questions, feel free to ask in the [Discussions](https://github.com/irbis-sh/zen-desktop/discussions/categories/q-a).
+Follow the [getting started guide](docs/index.md#getting-started) to begin working on Zen development. If you have any questions, feel free to ask in the [Discussions](https://github.com/rugabunda/zen-desktop-localcdn/discussions/categories/q-a).
 
 ## Contributing
 
@@ -134,7 +189,7 @@ Zen needs your help! You can report bugs, suggest and implement features, improv
 Zen exists thanks to the support of many incredible people and organizations, including:
 
 - Our contributors
-  <a href="https://github.com/irbis-sh/zen-desktop/graphs/contributors">
+  <a href="https://github.com/rugabunda/zen-desktop-localcdn/graphs/contributors">
   <img src="https://opencollective.com/irbis-sh/contributors.svg?width=890&button=false" alt="Avatars of all GitHub contributors to Zen" />
   </a>
 
@@ -151,4 +206,4 @@ Zen exists thanks to the support of many incredible people and organizations, in
 
 ## License
 
-This project is licensed under the [MIT License](https://github.com/irbis-sh/zen-desktop/blob/master/LICENSE). Some code and assets included with Zen are licensed under different terms. For more information, see the [COPYING](https://github.com/irbis-sh/zen-desktop/blob/master/COPYING.md) file.
+This project is licensed under the [MIT License](https://github.com/rugabunda/zen-desktop-localcdn/blob/master/LICENSE). Some code and assets included with Zen are licensed under different terms. For more information, see the [COPYING](https://github.com/rugabunda/zen-desktop-localcdn/blob/master/COPYING.md) file.

@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Only the [latest version](https://github.com/irbis-sh/zen-desktop/releases/latest) of the app is actively supported.
+Only the [latest version](https://github.com/rugabunda/zen-desktop-localcdn/releases/latest) of the app is actively supported.
 
 ## Reporting a Vulnerability
 

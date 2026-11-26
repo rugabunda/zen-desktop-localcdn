@@ -5,11 +5,11 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/irbis-sh/zen-desktop/internal/fetchmeta"
-	"github.com/irbis-sh/zen-desktop/internal/networkrules/contenttype"
-	"github.com/irbis-sh/zen-desktop/internal/networkrules/exceptionrule"
-	"github.com/irbis-sh/zen-desktop/internal/networkrules/rule"
-	"github.com/irbis-sh/zen-desktop/internal/networkrules/rulemodifiers"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/fetchmeta"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/networkrules/contenttype"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/networkrules/exceptionrule"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/networkrules/rule"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/networkrules/rulemodifiers"
 )
 
 type NetworkRules struct {

@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Atzera egin"
+  },
+  "blockPage": {
+    "title": "Eskaera blokeatuta",
+    "heading": "Zen-ek blokeatuta",
+    "rule": "Araua:",
+    "filterList": "Iragazki-zerrenda:",
+    "allow": "Baimendu"
+  },
+  "errorPage": {
+    "technicalDetails": "Xehetasun teknikoak",
+    "retry": "Saiatu berriro",
+    "timeout": {
+      "title": "Gune honek denbora gehiegi hartu du erantzuteko",
+      "message": "Zerbitzariak ez zuen garaiz erantzun. Baliteke gainezka egotea edo zure konexioarekin arazo bat egotea."
+    },
+    "notFound": {
+      "title": "Ez da zerbitzaria aurkitu",
+      "message": "Zen-ek ezin izan du zerbitzaririk aurkitu helbide honetan. Egiaztatu helbidea akats ortografikorik dagoen, edo saiatu berriro unetxo batean."
+    },
+    "refused": {
+      "title": "Konexioari uko egin zaio",
+      "message": "Zerbitzariak uko egin dio konexioari. Baliteke gunea erorita egotea edo ataka horretan konexioak onartzen ez izatea."
+    },
+    "reset": {
+      "title": "Konexioa berrezarri da",
+      "message": "Zerbitzariarekiko konexioa eten da. Normalean behin-behinekoa izaten da."
+    },
+    "tls": {
+      "title": "Konexio seguruak huts egin du",
+      "message": "Zen-ek ezin izan du konexio segurua ezarri gune honekin. Berriro saiatuta, baliteke Zen-en iragazkirik gabe konektatzea gune honetarako."
+    },
+    "unreachable": {
+      "title": "Ezin da gune honetara iritsi",
+      "message": "Zen-ek ezin izan du zerbitzarira iritsi. Egiaztatu zure konexioa edo saiatu berriro unetxo batean."
+    },
+    "internal": {
+      "title": "Zerbait gaizki joan da",
+      "message": "Zen-ek barne-errore bat aurkitu du orri hau prozesatzean. Berriro saiatzeak lagun dezake."
+    }
+  }
+}

@@ -52,12 +52,12 @@ Thank you for using Zen!
 * Other minor bugfixes and improvements.
 
 ### New Contributors
-* @prascli made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/881
-* @viesloxy made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/906
+* @prascli made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/881
+* @viesloxy made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/906
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.29.0...v0.30.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.29.0...v0.30.0
 
 ## v0.29.0
 
@@ -76,7 +76,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.28.0...v0.29.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.28.0...v0.29.0
 
 ## v0.28.0
 
@@ -94,7 +94,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.27.1...v0.28.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.27.1...v0.28.0
 
 ## v0.27.1
 
@@ -106,7 +106,28 @@ Thank you for using Zen!
   
   Thank you for using Zen!
   
-  **Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.27.0...v0.27.1
+  **Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.27.0...v0.27.1
+
+## Unreleased
+
+### What's New
+
+* **Local Resource Interception & Injection Engine**
+  Zen can now serve bundled copies of popular CDN libraries (jQuery,
+  Bootstrap, Font Awesome, React, Vue.js, Axios, Lodash, and more) directly
+  from your device instead of downloading them from remote CDNs. HTML
+  responses are rewritten to strip `integrity` and `crossorigin` attributes so
+  browsers accept the locally served replacements. New settings under
+  Settings > Local Resources let you enable the engine, block requests for
+  missing resources, choose which libraries are active, configure a custom
+  resource directory, and import/export custom resource mappings.
+
+### Migration notes
+
+* Existing configurations are migrated automatically (config migration
+  `v0.26.0`): the Local Resource Engine is enabled by default and the new
+   `localResources` section is added to `config.json`. You can disable it at
+   any time in Settings > Local Resources.
 
 ## v0.27.0
 
@@ -122,7 +143,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.26.0...v0.27.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.26.0...v0.27.0
 
 ## v0.26.0
 
@@ -146,7 +167,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.25.1...v0.26.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.25.1...v0.26.0
 
 ## v0.25.1
 
@@ -159,7 +180,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.25.0...v0.25.1
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.25.0...v0.25.1
 
 ## v0.25.0
 
@@ -183,12 +204,12 @@ Thank you for using Zen!
   Faster process lookups on Linux via kernel Netlink queries instead of `/proc` parsing (thanks @LucasM4r!), and the Rules help button now points to Zen's new documentation site.
 
 ### New Contributors
-* @vuanhvu11982 made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/760
-* @yofukashino made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/769
+* @vuanhvu11982 made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/760
+* @yofukashino made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/769
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.24.1...v0.25.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.24.1...v0.25.0
 
 ## v0.24.1
 
@@ -199,7 +220,7 @@ Thank you for using Zen!
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.24.0...v0.24.1
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.24.0...v0.24.1
 
 ## v0.24.0
 
@@ -214,11 +235,11 @@ Thank you for using Zen!
   Zen now accepts noop modifiers (`_`) in rules and ignores them during parsing, which improves compatibility with filter lists. Thanks to @kamalovk!
 
 ### New Contributors
-* @LucasM4r made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/726
+* @LucasM4r made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/726
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.23.0...v0.24.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.23.0...v0.24.0
 
 ## v0.23.0
 
@@ -238,13 +259,13 @@ Thank you for using Zen!
   Tightened the scope of generated certificates (thanks @inflame-ue!), fixed a resource leak when the proxy fails to start (thanks @Mirwinli!), improved filtering accuracy (thanks @Mirwinli!), and made other internal improvements to the filtering engine.
 
 ### New Contributors
-* @Mirwinli made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/700
-* @AI-Avalon made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/696
-* @inflame-ue made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/717
+* @Mirwinli made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/700
+* @AI-Avalon made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/696
+* @inflame-ue made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/717
 
 Thank you for using Zen!
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.22.0...v0.23.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.22.0...v0.23.0
 
 ## v0.22.0
 
@@ -262,11 +283,11 @@ Thank you for using Zen!
   The header and filter lists now use cleaner divider styling for a more consistent look.
 
 ### New Contributors
-* @qorexdevs made their first contribution in https://github.com/irbis-sh/zen-desktop/pull/682
+* @qorexdevs made their first contribution in https://github.com/rugabunda/zen-desktop-localcdn/pull/682
 
 Thank you for using Zen!
 
-**Full changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.21.1...v0.22.0
+**Full changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.21.1...v0.22.0
 
 ## v0.21.1
 
@@ -274,7 +295,7 @@ Thank you for using Zen!
 
 This is a hotfix for `0.21.0`, which had an incorrect version number in the file manifest.
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.21.0...v0.21.1
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.21.0...v0.21.1
 
 ## v0.21.0
 
@@ -283,7 +304,7 @@ This is a hotfix for `0.21.0`, which had an incorrect version number in the file
   The new **"App routing"** setting gives you the ability to choose which apps should use Zen's proxy. It gives you the ability to exclude a developer tool which has trouble with proxying, a gaming app where you want maximum performance, or a browser with built-in ad-blocking.
 - Other minor improvements.
 
-**Full Changelog**: https://github.com/irbis-sh/zen-desktop/compare/v0.20.0...v0.21.0
+**Full Changelog**: https://github.com/rugabunda/zen-desktop-localcdn/compare/v0.20.0...v0.21.0
 
 ## v0.20.0
 

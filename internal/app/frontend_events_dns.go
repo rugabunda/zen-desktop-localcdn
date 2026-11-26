@@ -1,6 +1,6 @@
 package app
 
-import "github.com/irbis-sh/zen-desktop/internal/dns/resolver"
+import "github.com/rugabunda/zen-desktop-localcdn/internal/dns/resolver"
 
 const dnsStatusChannel = "dns:status"
 

@@ -16,8 +16,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/irbis-sh/zen-desktop/internal/process"
-	"github.com/irbis-sh/zen-desktop/internal/redacted"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/process"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/redacted"
 )
 
 const (

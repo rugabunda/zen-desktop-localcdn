@@ -28,6 +28,12 @@
     "saveError": "Nem sikerült menteni az útválasztási beállításokat: {{error}}",
     "selectError": "Nem sikerült kiválasztani az alkalmazást: {{error}}"
   },
+  "assetPortInput": {
+    "description": "A port, amelyet a belső erőforrás-kiszolgáló használ a szkriptek és stílusok befecskendezéséhez.",
+    "helper": "Az 1024 alatti port használata emelt jogosultságokat igényelhet.",
+    "label": "Erőforrás-kiszolgáló port",
+    "setError": "Az erőforrás-kiszolgáló portjának beállítása sikertelen: {{error}}"
+  },
   "autoStartSwitch": {
     "description": "A Zen automatikus indítása bejelentkezéskor",
     "disableError": "Nem sikerült kikapcsolni az automatikus indítást: {{error}}",
@@ -143,6 +149,52 @@
       "title": "Üdvözöl a Zen!"
     }
   },
+  "localResources": {
+    "blockMissing": {
+      "description": "Bekapcsolásakor az ismert CDN-tartományokra irányuló, csomagolt helyi másolattal nem rendelkező kérések továbbítás helyett blokkolva lesznek.",
+      "label": "Hiányzó erőforrások blokkolása",
+      "setError": "A hiányzó erőforrások blokkolása beállítás frissítése sikertelen: {{error}}"
+    },
+    "counter": {
+      "cacheNote": "A gyorsítótárazott erőforrásokat a böngésző szolgálja ki, és csak a gyorsítótár törlése után számítanak.",
+      "cdn": "CDN",
+      "filter": "Szűrő",
+      "filterListHits": "Szűrőlista-találatok",
+      "label": "Helyben kiszolgált erőforrások",
+      "perCDN": "CDN-ként",
+      "perLibrary": "Könyvtáranként",
+      "reset": "Számláló visszaállítása",
+      "resetError": "A számláló visszaállítása sikertelen: {{error}}",
+      "sinceInstall": "Telepítés óta",
+      "sinceReset": "Az utolsó visszaállítás óta",
+      "total": "Összesen"
+    },
+    "customDir": {
+      "description": "Az egyéni erőforrás-hozzárendelések által hivatkozott fájlokat tartalmazó mappa.",
+      "helper": "Az egyéni erőforrások letiltásához hagyja üresen.",
+      "label": "Egyéni erőforrások mappája",
+      "setError": "Az egyéni erőforrások mappájának beállítása sikertelen: {{error}}"
+    },
+    "enable": {
+      "description": "Népszerű CDN-könyvtárak csomagolt másolatainak kiszolgálása a távoli CDN-ekről való letöltés helyett.",
+      "label": "Helyi erőforrás-motor",
+      "setError": "A helyi erőforrás-motor beállításának frissítése sikertelen: {{error}}"
+    },
+    "importExport": {
+      "export": "Hozzárendelések exportálása",
+      "exportError": "Az egyéni erőforrás-hozzárendelések exportálása sikertelen: {{error}}",
+      "exportSuccess": "Az egyéni erőforrás-hozzárendelések exportálása sikerült",
+      "import": "Hozzárendelések importálása",
+      "importError": "Az egyéni erőforrás-hozzárendelések importálása sikertelen: {{error}}",
+      "importSuccess": "Az egyéni erőforrás-hozzárendelések importálása sikerült",
+      "label": "Egyéni erőforrás-hozzárendelések"
+    },
+    "libraries": {
+      "description": "Válassza ki, mely könyvtárak szolgálhatók ki helyben.",
+      "label": "Könyvtárak",
+      "toggleError": "A könyvtár frissítése sikertelen: {{error}}"
+    }
+  },
   "pacPortInput": {
     "description": "A PAC (automatikus proxykonfiguráció) szerver portja (0 = véletlenszerű).",
     "helper": "1024 alatti port használatához emelt jogosultság kellhet.",
@@ -157,6 +209,8 @@
   "requestLog": {
     "emptyState": "Kezdj el böngészni a blokkolt kérések megtekintéséhez.",
     "filterName": "Szűrő neve",
+    "local": "Helyi",
+    "localBlocked": "Hiányzó erőforrás blokkolva",
     "method": "Metódus",
     "process": "Folyamat",
     "processName": "Név",
@@ -166,7 +220,10 @@
     "request": "Kérés",
     "rule": "Szabály",
     "rules": "Szabályok",
-    "url": "URL"
+    "url": "URL",
+    "version": "Verzió",
+    "versionDowngraded": "A kértnél régebbi verzió lett kiszolgálva",
+    "versionUpgraded": "A kértnél újabb verzió lett kiszolgálva"
   },
   "rules": {
     "help": "Súgó",
@@ -214,7 +271,8 @@
     "sections": {
       "advanced": "Speciális",
       "app": "Alkalmazás",
-      "dns": "DNS"
+      "dns": "DNS",
+      "localResources": "Helyi erőforrások"
     },
     "theme": {
       "chooseTheme": "Téma kiválasztása",

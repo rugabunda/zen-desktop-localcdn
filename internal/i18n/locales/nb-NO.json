@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Gå tilbake"
+  },
+  "blockPage": {
+    "title": "Forespørsel blokkert",
+    "heading": "Blokkert av Zen",
+    "rule": "Regel:",
+    "filterList": "Filterliste:",
+    "allow": "Tillat"
+  },
+  "errorPage": {
+    "technicalDetails": "Tekniske detaljer",
+    "retry": "Prøv igjen",
+    "timeout": {
+      "title": "Dette nettstedet brukte for lang tid på å svare",
+      "message": "Serveren svarte ikke i tide. Den kan være overbelastet, eller det kan være et problem med tilkoblingen din."
+    },
+    "notFound": {
+      "title": "Finner ikke serveren",
+      "message": "Zen fant ingen server på denne adressen. Kontroller adressen for skrivefeil, eller prøv igjen om litt."
+    },
+    "refused": {
+      "title": "Tilkoblingen ble avvist",
+      "message": "Serveren avviste tilkoblingen. Nettstedet kan være nede, eller det godtar kanskje ikke tilkoblinger på denne porten."
+    },
+    "reset": {
+      "title": "Tilkoblingen ble tilbakestilt",
+      "message": "Tilkoblingen til serveren ble avbrutt. Dette er vanligvis midlertidig."
+    },
+    "tls": {
+      "title": "Sikker tilkobling mislyktes",
+      "message": "Zen kunne ikke opprette en sikker tilkobling til dette nettstedet. Hvis du prøver igjen, kan det hende at den kobles til på nytt uten Zens filtrering for dette nettstedet."
+    },
+    "unreachable": {
+      "title": "Dette nettstedet kan ikke nås",
+      "message": "Zen nådde ikke serveren. Kontroller tilkoblingen, eller prøv igjen om litt."
+    },
+    "internal": {
+      "title": "Noe gikk galt",
+      "message": "Zen støtte på en intern feil under behandlingen av denne siden. Det kan hjelpe å prøve igjen."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Terug"
+  },
+  "blockPage": {
+    "title": "Verzoek geblokkeerd",
+    "heading": "Geblokkeerd door Zen",
+    "rule": "Regel:",
+    "filterList": "Filterlijst:",
+    "allow": "Toestaan"
+  },
+  "errorPage": {
+    "technicalDetails": "Technische details",
+    "retry": "Opnieuw proberen",
+    "timeout": {
+      "title": "Deze site deed er te lang over om te reageren",
+      "message": "De server reageerde niet op tijd. Hij is mogelijk overbelast, of er is een probleem met je verbinding."
+    },
+    "notFound": {
+      "title": "Server niet gevonden",
+      "message": "Zen kon op dit adres geen server vinden. Controleer het adres op typefouten of probeer het zo opnieuw."
+    },
+    "refused": {
+      "title": "Verbinding geweigerd",
+      "message": "De server weigerde de verbinding. De site is mogelijk offline of accepteert geen verbindingen op deze poort."
+    },
+    "reset": {
+      "title": "Verbinding is gereset",
+      "message": "De verbinding met de server is onderbroken. Dit is meestal tijdelijk."
+    },
+    "tls": {
+      "title": "Beveiligde verbinding mislukt",
+      "message": "Zen kon geen beveiligde verbinding met deze site tot stand brengen. Als je het opnieuw probeert, wordt de verbinding mogelijk hersteld zonder de filtering van Zen voor deze site."
+    },
+    "unreachable": {
+      "title": "Deze site is niet bereikbaar",
+      "message": "Zen kon de server niet bereiken. Controleer je verbinding of probeer het zo opnieuw."
+    },
+    "internal": {
+      "title": "Er is iets misgegaan",
+      "message": "Zen is een interne fout tegengekomen bij het verwerken van deze pagina. Opnieuw proberen kan helpen."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Späť"
+  },
+  "blockPage": {
+    "title": "Požiadavka zablokovaná",
+    "heading": "Zablokované aplikáciou Zen",
+    "rule": "Pravidlo:",
+    "filterList": "Zoznam filtrov:",
+    "allow": "Povoliť"
+  },
+  "errorPage": {
+    "technicalDetails": "Technické podrobnosti",
+    "retry": "Skúsiť znova",
+    "timeout": {
+      "title": "Tejto stránke trvalo príliš dlho odpovedať",
+      "message": "Server včas neodpovedal. Môže byť preťažený alebo môže byť problém s vaším pripojením."
+    },
+    "notFound": {
+      "title": "Server sa nenašiel",
+      "message": "Zen na tejto adrese nenašiel server. Skontrolujte adresu, či neobsahuje preklepy, alebo to skúste o chvíľu znova."
+    },
+    "refused": {
+      "title": "Pripojenie odmietnuté",
+      "message": "Server odmietol pripojenie. Stránka môže byť nedostupná alebo nemusí prijímať pripojenia na tomto porte."
+    },
+    "reset": {
+      "title": "Pripojenie bolo obnovené",
+      "message": "Spojenie so serverom bolo prerušené. Zvyčajne je to dočasné."
+    },
+    "tls": {
+      "title": "Zabezpečené pripojenie zlyhalo",
+      "message": "Zen nedokázal nadviazať zabezpečené pripojenie k tejto stránke. Opakovaním sa môže pripojenie obnoviť bez filtrovania Zenom pre túto stránku."
+    },
+    "unreachable": {
+      "title": "Túto stránku nie je možné dosiahnuť",
+      "message": "Zen nedokázal dosiahnuť server. Skontrolujte pripojenie alebo to skúste o chvíľu znova."
+    },
+    "internal": {
+      "title": "Niečo sa pokazilo",
+      "message": "Zen narazil na internú chybu pri spracovaní tejto stránky. Opakovanie môže pomôcť."
+    }
+  }
+}

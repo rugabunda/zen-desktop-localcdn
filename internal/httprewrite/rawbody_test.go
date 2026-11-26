@@ -7,8 +7,8 @@ import (
 	"testing"
 	"testing/synctest"
 
-	"github.com/irbis-sh/zen-desktop/internal/httprewrite"
 	"github.com/klauspost/compress/zstd"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/httprewrite"
 )
 
 func TestBufferRewriteKeepsEncoding(t *testing.T) {

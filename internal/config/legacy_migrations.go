@@ -11,8 +11,8 @@ import (
 	"strings"
 
 	"github.com/blang/semver"
-	"github.com/irbis-sh/zen-desktop/internal/autostart"
-	"github.com/irbis-sh/zen-desktop/internal/constants"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/autostart"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/constants"
 )
 
 type legacyMigration struct {
@@ -36,14 +36,14 @@ var legacyMigrations = []legacyMigration{
 		return nil
 	}},
 	{"v0.6.0", func(c *Config) error {
-		// https://github.com/irbis-sh/zen-desktop/issues/146
+		// https://github.com/rugabunda/zen-desktop-localcdn/issues/146
 		if err := c.ToggleFilterList("https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt", true); err != nil {
 			return err
 		}
 		return nil
 	}},
 	{"v0.7.0", func(c *Config) error {
-		// https://github.com/irbis-sh/zen-desktop/issues/147#issuecomment-2521317897
+		// https://github.com/rugabunda/zen-desktop-localcdn/issues/147#issuecomment-2521317897
 		return c.update(func() error {
 			for i, list := range c.Filter.FilterLists {
 				if list.URL == "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt" || list.URL == "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt" {
@@ -358,7 +358,21 @@ var legacyMigrations = []legacyMigration{
 			return nil
 		})
 	}},
-	{"v0.25.0", func(_ *Config) error {
+	{"v0.26.0", func(c *Config) error {
+		// Enable the local resource interception & injection engine for
+		// existing installs. Fresh installs get the same default from
+		// default-config.json.
+		return c.update(func() error {
+			c.LocalResources.Enabled = true
+			if c.LocalResources.Stats.ByLibrary == nil {
+				c.LocalResources.Stats.ByLibrary = make(map[string]int64)
+			}
+			if c.LocalResources.Stats.ByCDN == nil {
+				c.LocalResources.Stats.ByCDN = make(map[string]int64)
+			}
+			return nil
+		})
+	}}, {"v0.25.0", func(_ *Config) error {
 		if runtime.GOOS != "linux" {
 			return nil
 		}

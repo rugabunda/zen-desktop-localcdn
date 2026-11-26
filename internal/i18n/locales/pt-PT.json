@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Voltar"
+  },
+  "blockPage": {
+    "title": "Pedido bloqueado",
+    "heading": "Bloqueado pelo Zen",
+    "rule": "Regra:",
+    "filterList": "Lista de filtros:",
+    "allow": "Permitir"
+  },
+  "errorPage": {
+    "technicalDetails": "Detalhes técnicos",
+    "retry": "Tentar novamente",
+    "timeout": {
+      "title": "Este site demorou demasiado a responder",
+      "message": "O servidor não respondeu a tempo. Pode estar sobrecarregado ou poderá haver um problema com a sua ligação."
+    },
+    "notFound": {
+      "title": "Servidor não encontrado",
+      "message": "O Zen não conseguiu encontrar um servidor neste endereço. Verifique se há erros de escrita no endereço ou tente novamente daqui a pouco."
+    },
+    "refused": {
+      "title": "Ligação recusada",
+      "message": "O servidor recusou a ligação. O site pode estar em baixo ou pode não aceitar ligações nesta porta."
+    },
+    "reset": {
+      "title": "A ligação foi reposta",
+      "message": "A ligação ao servidor foi interrompida. Normalmente é temporária."
+    },
+    "tls": {
+      "title": "A ligação segura falhou",
+      "message": "O Zen não conseguiu estabelecer uma ligação segura a este site. Tentar novamente pode restabelecer a ligação sem a filtragem do Zen para este site."
+    },
+    "unreachable": {
+      "title": "Não é possível aceder a este site",
+      "message": "O Zen não conseguiu chegar ao servidor. Verifique a sua ligação ou tente novamente daqui a pouco."
+    },
+    "internal": {
+      "title": "Algo correu mal",
+      "message": "O Zen encontrou um erro interno ao processar esta página. Tentar novamente pode ajudar."
+    }
+  }
+}

@@ -10,7 +10,7 @@ import "C"
 import (
 	"unsafe"
 
-	"github.com/irbis-sh/zen-desktop/internal/constants"
+	"github.com/rugabunda/zen-desktop-localcdn/internal/constants"
 )
 
 // WebKit names its data folders after GLib's program name, which defaults to

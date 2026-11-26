@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Înapoi"
+  },
+  "blockPage": {
+    "title": "Cerere blocată",
+    "heading": "Blocat de Zen",
+    "rule": "Regulă:",
+    "filterList": "Listă de filtre:",
+    "allow": "Permite"
+  },
+  "errorPage": {
+    "technicalDetails": "Detalii tehnice",
+    "retry": "Reîncearcă",
+    "timeout": {
+      "title": "Acest site a durat prea mult să răspundă",
+      "message": "Serverul nu a răspuns la timp. S-ar putea să fie supraîncărcat sau să existe o problemă cu conexiunea ta."
+    },
+    "notFound": {
+      "title": "Serverul nu a fost găsit",
+      "message": "Zen nu a putut găsi un server la această adresă. Verifică adresa pentru greșeli de tastare sau încearcă din nou peste un moment."
+    },
+    "refused": {
+      "title": "Conexiune refuzată",
+      "message": "Serverul a refuzat conexiunea. Site-ul ar putea fi indisponibil sau ar putea să nu accepte conexiuni pe acest port."
+    },
+    "reset": {
+      "title": "Conexiunea a fost resetată",
+      "message": "Conexiunea cu serverul a fost întreruptă. De obicei este temporară."
+    },
+    "tls": {
+      "title": "Conexiunea securizată a eșuat",
+      "message": "Zen nu a putut stabili o conexiune securizată cu acest site. Reîncercarea poate reconecta fără filtrarea Zen pentru acest site."
+    },
+    "unreachable": {
+      "title": "Acest site nu poate fi accesat",
+      "message": "Zen nu a putut ajunge la server. Verifică conexiunea sau încearcă din nou peste un moment."
+    },
+    "internal": {
+      "title": "Ceva a mers greșit",
+      "message": "Zen a întâmpinat o eroare internă la procesarea acestei pagini. Reîncercarea ar putea ajuta."
+    }
+  }
+}

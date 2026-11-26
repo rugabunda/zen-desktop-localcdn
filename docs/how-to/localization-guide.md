@@ -132,4 +132,4 @@ This only covers the frontend. Text for the pages shown in the browser goes in [
 
 ## Need help?
 
-If you have any questions about the translation process, feel free to ask in the [Discussions](https://github.com/irbis-sh/zen-desktop/discussions/categories/contributor-q-a) section of the GitHub repository, join our [Discord server](https://discord.gg/jSzEwby7JY), or contact one of the project leads directly via email.
+If you have any questions about the translation process, feel free to ask in the [Discussions](https://github.com/rugabunda/zen-desktop-localcdn/discussions/categories/contributor-q-a) section of the GitHub repository, join our [Discord server](https://discord.gg/jSzEwby7JY), or contact one of the project leads directly via email.

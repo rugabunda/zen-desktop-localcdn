@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Torna enrere"
+  },
+  "blockPage": {
+    "title": "Sol·licitud bloquejada",
+    "heading": "Bloquejat per Zen",
+    "rule": "Regla:",
+    "filterList": "Llista de filtres:",
+    "allow": "Permet"
+  },
+  "errorPage": {
+    "technicalDetails": "Detalls tècnics",
+    "retry": "Torna-ho a provar",
+    "timeout": {
+      "title": "Aquest lloc ha trigat massa a respondre",
+      "message": "El servidor no ha respost a temps. Pot estar sobrecarregat o pot haver-hi un problema amb la vostra connexió."
+    },
+    "notFound": {
+      "title": "No s'ha trobat el servidor",
+      "message": "Zen no ha pogut trobar cap servidor en aquesta adreça. Comproveu si l'adreça té errors o torneu-ho a provar d'aquí a un moment."
+    },
+    "refused": {
+      "title": "Connexió rebutjada",
+      "message": "El servidor ha rebutjat la connexió. Pot ser que el lloc estigui caigut o que no accepti connexions en aquest port."
+    },
+    "reset": {
+      "title": "S'ha restablert la connexió",
+      "message": "S'ha interromput la connexió amb el servidor. Normalment és temporal."
+    },
+    "tls": {
+      "title": "La connexió segura ha fallat",
+      "message": "Zen no ha pogut establir una connexió segura amb aquest lloc. Si ho torneu a provar, és possible que es reconnecti sense el filtratge de Zen per a aquest lloc."
+    },
+    "unreachable": {
+      "title": "No es pot accedir a aquest lloc",
+      "message": "Zen no ha pogut arribar al servidor. Comproveu la vostra connexió o torneu-ho a provar d'aquí a un moment."
+    },
+    "internal": {
+      "title": "Alguna cosa ha anat malament",
+      "message": "Zen ha trobat un error intern en processar aquesta pàgina. Tornar-ho a provar pot ajudar."
+    }
+  }
+}

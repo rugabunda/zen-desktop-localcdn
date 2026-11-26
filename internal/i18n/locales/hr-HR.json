@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Natrag"
+  },
+  "blockPage": {
+    "title": "Zahtjev blokiran",
+    "heading": "Blokirao Zen",
+    "rule": "Pravilo:",
+    "filterList": "Popis filtara:",
+    "allow": "Dopusti"
+  },
+  "errorPage": {
+    "technicalDetails": "Tehnički detalji",
+    "retry": "Pokušaj ponovno",
+    "timeout": {
+      "title": "Ovo je web-mjesto predugo odgovaralo",
+      "message": "Poslužitelj nije odgovorio na vrijeme. Možda je preopterećen ili postoji problem s vašom vezom."
+    },
+    "notFound": {
+      "title": "Poslužitelj nije pronađen",
+      "message": "Zen nije mogao pronaći poslužitelj na ovoj adresi. Provjerite ima li u adresi tipografskih pogrešaka ili pokušajte ponovno za trenutak."
+    },
+    "refused": {
+      "title": "Veza odbijena",
+      "message": "Poslužitelj je odbio vezu. Web-mjesto možda ne radi ili ne prihvaća veze na ovim vratima."
+    },
+    "reset": {
+      "title": "Veza je resetirana",
+      "message": "Veza s poslužiteljem je prekinuta. To je obično privremeno."
+    },
+    "tls": {
+      "title": "Sigurna veza nije uspjela",
+      "message": "Zen nije mogao uspostaviti sigurnu vezu s ovim web-mjestom. Ponovni pokušaj može se ponovno povezati bez Zenovog filtriranja za ovo web-mjesto."
+    },
+    "unreachable": {
+      "title": "Ovo web-mjesto nije dostupno",
+      "message": "Zen nije mogao doći do poslužitelja. Provjerite vezu ili pokušajte ponovno za trenutak."
+    },
+    "internal": {
+      "title": "Nešto je pošlo po zlu",
+      "message": "Zen je naišao na unutarnju pogrešku tijekom obrade ove stranice. Ponovni pokušaj može pomoći."
+    }
+  }
+}

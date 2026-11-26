@@ -1,0 +1,45 @@
+{
+  "common": {
+    "url": "URL:",
+    "goBack": "Palaa takaisin"
+  },
+  "blockPage": {
+    "title": "Pyyntö estetty",
+    "heading": "Zen esti",
+    "rule": "Sääntö:",
+    "filterList": "Suodatinluettelo:",
+    "allow": "Salli"
+  },
+  "errorPage": {
+    "technicalDetails": "Tekniset tiedot",
+    "retry": "Yritä uudelleen",
+    "timeout": {
+      "title": "Tämän sivuston vastaaminen kesti liian kauan",
+      "message": "Palvelin ei vastannut ajoissa. Se voi olla ylikuormitettu tai yhteydessäsi voi olla ongelma."
+    },
+    "notFound": {
+      "title": "Palvelinta ei löytynyt",
+      "message": "Zen ei löytänyt palvelinta tästä osoitteesta. Tarkista osoite kirjoitusvirheiden varalta tai yritä hetken päästä uudelleen."
+    },
+    "refused": {
+      "title": "Yhteys evätty",
+      "message": "Palvelin hylkäsi yhteyden. Sivusto voi olla alhaalla tai se ei ehkä hyväksy yhteyksiä tähän porttiin."
+    },
+    "reset": {
+      "title": "Yhteys nollattiin",
+      "message": "Yhteys palvelimeen katkesi. Tämä on yleensä väliaikaista."
+    },
+    "tls": {
+      "title": "Suojattu yhteys epäonnistui",
+      "message": "Zen ei saanut muodostettua suojattua yhteyttä tähän sivustoon. Uudelleen yrittäminen voi yhdistää ilman Zenin suodatusta tälle sivustolle."
+    },
+    "unreachable": {
+      "title": "Tähän sivustoon ei saada yhteyttä",
+      "message": "Zen ei tavoittanut palvelinta. Tarkista yhteytesi tai yritä hetken päästä uudelleen."
+    },
+    "internal": {
+      "title": "Jokin meni pieleen",
+      "message": "Zen kohtasi sisäisen virheen tätä sivua käsitellessään. Uudelleen yrittäminen voi auttaa."
+    }
+  }
+}
