@@ -12,7 +12,7 @@ Use `task` commands when available.
 - Build: `task build-dev`
 - Build (production installer, Windows; requires NSIS `makensis` on PATH and wails CLI matching go.mod): `task build:prod`
 - Build (production exe, no installer): `task build:prod-noupdate`
-- Tests (Go only): `task test`
+- Tests (Go, scriptlets, and extended CSS): `task test`
 - Lint (Go and frontend): `task lint`
 - Lint (frontend only): `task frontend:lint`
 - Format (Go): `task fmt-go`
@@ -88,9 +88,11 @@ $env:GOMODCACHE = Join-Path $env:GOPATH 'pkg\mod'
 $env:GOCACHE = 'D:\tools\go-build'
 $env:GOLANGCI_LINT_CACHE = 'D:\tools\golangci-lint-cache'
 $env:NPM_CONFIG_OFFLINE = 'false'
-$env:PATH = (Join-Path $env:GOPATH 'bin') + ';' + $env:PATH
+$env:PATH = 'D:\Tools\mingw64\bin;D:\Tools\node-24.21.0-win32-x64;' + (Join-Path $env:GOPATH 'bin') + ';' + $env:PATH
 ```
 
 - Large downloads (Go module cache, npm cache, installed tools, tool installers) live under `D:\tools`, never in `%TEMP` or on C:. Two junctions make the default locations use D:: `C:\Users\Ty\go` -> `D:\tools\go` (so plain `go install` lands its binary in `D:\tools\go\bin`, since `GOBIN` defaults to GOPATH's bin, and the module cache is `D:\tools\go\pkg\mod`) and `%LOCALAPPDATA%\npm-cache` -> `D:\tools\npm-cache`; the npm cache path is additionally set globally via `npm config set cache` in `%USERPROFILE%\.npmrc` (universal, not project-specific). Other caches: GOCACHE=`D:\tools\go-build`, GOLANGCI_LINT_CACHE=`D:\tools\golangci-lint-cache` (set via env vars below). Install Go tools with: `go install github.com/wailsapp/wails/v2/cmd/wails@<version-from-go.mod>` and `go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest` (golangci-lint **v2** — v1 cannot read Go 1.27 export data). Currently provisioned in `D:\tools\go\bin`: golangci-lint 2.15.0, wails v2.14.0, gopls. When a tool is missing, re-run its install command rather than hunting `%TEMP`. NSIS 3.x is system-wide (`winget install NSIS.NSIS`) for `task build:prod`. `winget` does not refresh PATH in the running shell, so open a new shell or prepend `C:\Program Files (x86)\NSIS` to `$env:PATH` before building.
 - `task build:prod` writes `build/bin/Zen.exe` plus the NSIS installer (`build/bin/Zen-amd64-installer.exe`); the installer needs elevation and installs per-user under `%LocalAppData%\Programs\Zen\Zen`.
 - If `wails build` fails with `internal error: package ... without types`, the CLI or caches are stale: match the wails CLI to go.mod, run `go clean -cache -modcache`, then rebuild.
+- Node 24 is required for scriptlet tests: `jslibs/scriptlets/package.json` pins `>=24.15.0 <25`. The system Node 26.13.1 caused six failures (`Received function did not throw`) on 2026-11-29. A portable Node 24.21.0 runtime with npm/npx 12.2.3 is provisioned at `D:\Tools\node-24.21.0-win32-x64`; the PATH setup above selects it. Verify with `node --version` before `task test`, `task lint`, or `task build:prod`.
+- `task test-go` runs `go test -race ./...`, which requires CGO and a working C toolchain. WinLibs GCC 16.2.0 with MinGW-w64 14.0.0 UCRT is provisioned at `D:\Tools\mingw64`; the PATH setup above selects it. Set `$env:CGO_ENABLED = '1'` before `task test` or `task test-go`. Verified on 2026-11-29: the full `task test` passed, including `go test -race ./...`. `D:\Tools\LLVM20\bin\clang.exe` is not a substitute here: it failed race-test linking with `LNK1143: invalid or corrupt file: no symbol for COMDAT section 0x6` (and `LNK4044` for `/T`). Use `$env:CGO_ENABLED = '0'; go test ./...` only when a non-race fallback is needed.
